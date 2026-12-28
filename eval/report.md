@@ -21,7 +21,7 @@
 Notes:
 - Human results are **pending** until reviewers fill the CSVs in `eval/human_review/`.
 - Unreviewed LLM/weak labels are not ground truth. Regenerate the reviewed test label file by filling `human_category` in `eval/human_review/test_labels_reviewed.csv`, then rerun `python eval/run.py`.
-- With `llm.provider: mock`, answer, BLEU, ROUGE-L and latency numbers describe the mock LLM only. Set a real provider in `.env` and rerun to measure the real model.
+- Answer, BLEU, ROUGE-L and latency numbers describe the LLM named at the top of this report. With `llm.provider: mock` they describe the mock LLM only; set a real provider in `.env` and rerun to measure a real model.
 
 ## Additional metrics
 
@@ -61,9 +61,9 @@ Three versioned answer prompts were compared on validation data (same classifier
 ## Error analysis
 
 - Dataset: LegalQAEval is an extractive QA set built from general web passages. About half of the rows have no gold answer (unanswerable), so answer metrics are reported on the answerable subset, with refusal rate shown separately.
-- Category labels are weak keyword labels (`label_source: weak_keyword_v2`) because the dataset has no category labels and no real LLM key was configured. Human review is required before treating test labels as ground truth.
+- Category labels are weak keyword labels (`label_source: weak_keyword_v2`) because the dataset has no category labels. Human review is required before treating test labels as ground truth.
 - Test chunks are excluded from the retrieval index per the project rule. Some test questions therefore get refusals even when the topic exists in the index.
-- With the mock LLM, answers are extractive sentences copied from the top source, so BLEU against short gold spans is low; treat those numbers as a lower bound for the pipeline, not as an LLM quality result.
+- BLEU is scored against short extractive gold spans and refusals are scored, not excluded, so a high refusal rate keeps corpus BLEU low even when answered items are cited and correct.
 
 ## Human review workflow
 
