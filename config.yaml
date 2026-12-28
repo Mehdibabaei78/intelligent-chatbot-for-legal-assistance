@@ -1,0 +1,149 @@
+# Central configuration. All thresholds live here and are tuned on validation data only.
+project:
+  name: "Legal Assistance Chatbot"
+  disclaimer: "This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer."
+
+data:
+  dataset_id: "isaacus/LegalQAEval"
+  hf_base_url: "https://huggingface.co/datasets/isaacus/LegalQAEval/resolve/main"
+  raw_files:
+    val: "data/raw/legalqaeval_val.jsonl"
+    test: "data/raw/legalqaeval_test.jsonl"
+  processed_dir: "data/processed"
+  records_path: "data/processed/records.jsonl"
+  chunks_path: "data/processed/chunks.jsonl"
+  splits_dir: "data/processed/splits"
+  report_path: "data/processed/data_report.json"
+  categories: [contract, criminal, intellectual_property, family, employment, property, other]
+  min_category_size: 50
+  split:
+    train: 0.8
+    val: 0.1
+    test: 0.1
+    seed: 42
+  near_duplicate_jaccard: 0.85
+  chunk:
+    max_tokens: 400
+    overlap_tokens: 50
+  labeling:
+    # auto -> llm if a real LLM provider with a key is configured, else weak_keyword
+    method: "auto"
+  human_review:
+    test_labels_csv: "eval/human_review/test_labels.csv"
+    test_labels_reviewed_csv: "eval/human_review/test_labels_reviewed.csv"
+    min_rows: 200
+
+retrieval:
+  embedding_model: "BAAI/bge-small-en-v1.5"
+  index_dir: "artifacts/index"
+  # Per working rule 2: test data is never indexed.
+  index_splits: [train, val]
+  top_k: 5
+  rrf_k: 60
+  # Hybrid score is normalized to [0, 1]; best hit below this -> refuse.
+  min_score: 0.85
+  bm25_k1: 1.5
+  bm25_b: 0.75
+  batch_size: 64
+
+classifier:
+  type: "logistic_regression"
+  # C and class_weight were chosen on validation data (acc 89.6%, macro-F1 0.75)
+  C: 20.0
+  max_iter: 5000
+  class_weight: null
+  model_path: "artifacts/classifier.joblib"
+  metrics_path: "artifacts/classifier_metrics.json"
+  # selected category disagrees with classifier when confidence >= this
+  confident_threshold: 0.55
+  # auto mode: if top-1 minus top-2 probability < this, ask the user to pick
+  close_margin: 0.12
+  # Try DistilBERT only if validation accuracy is below this
+  distilbert_threshold: 0.80
+  distilbert_model: "distilbert-base-uncased"
+
+ambiguity:
+  require_jurisdiction: true
+  # Only personal / advice-seeking questions (with first-person markers) need jurisdiction.
+  jurisdiction_only_personal: true
+  max_clarifications: 2
+  # A question is treated as having a jurisdiction if one of these matches (case-insensitive).
+  jurisdiction_patterns:
+    - '\b(united states|u\.?s\.?a?\.?|usa|america|american|federal|federal law)\b'
+    - '\b(alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming)\b'
+    - '\b(united kingdom|uk|u\.k\.|britain|british|england|wales|scotland|northern ireland)\b'
+    - '\b(canada|australia|new zealand|india|pakistan|bangladesh|ireland|germany|france|spain|italy|netherlands|belgium|sweden|norway|denmark|finland|poland|switzerland|austria|iran|iraq|turkey|israel|egypt|south africa|nigeria|kenya|ghana|singapore|malaysia|china|japan|south korea|brazil|mexico|argentina|russia|ukraine|saudi arabia|united arab emirates|dubai)\b'
+    - '\b(european union|eu law|eu|eea|european)\b'
+    - '\b(state law|this state|my state|my country|province|territory)\b'
+  # Contract questions should name a contract type; otherwise ask for it.
+  contract_type_patterns:
+    - '\b(lease|tenancy|rental agreement|landlord)\b'
+    - '\b(employment contract|job contract|work contract|offer letter|severance agreement)\b'
+    - '\b(nda|non-disclosure|confidentiality agreement)\b'
+    - '\b(non-compete|noncompete|non-solicitation)\b'
+    - '\b(sale of goods|sales contract|purchase agreement|bill of sale|purchase order)\b'
+    - '\b(service agreement|services contract|consulting agreement|freelance contract|independent contractor)\b'
+    - '\b(loan agreement|promissory note|mortgage|credit agreement)\b'
+    - '\b(partnership agreement|shareholder agreement|operating agreement|llc agreement)\b'
+    - '\b(licen[cs]e agreement|licensing agreement|franchise agreement)\b'
+    - '\b(settlement agreement|release agreement|waiver)\b'
+    - '\b(construction contract|contractor agreement)\b'
+    - '\b(insurance policy|insurance contract)\b'
+    - '\b(terms of service|terms and conditions|tos|eula|privacy policy)\b'
+    - '\b(marriage contract|prenup|prenuptial agreement|postnup)\b'
+    - '\b(sale of land|property sale|real estate contract|deed of sale)\b'
+
+llm:
+  # mock | openai_compatible  (openai_compatible also works with Groq, Together, Ollama, vLLM, etc.)
+  provider: "mock"
+  model: "gpt-4o-mini"
+  base_url: "https://api.openai.com/v1"
+  api_key_env: "OPENAI_API_KEY"
+  temperature: 0.0
+  max_tokens: 700
+  timeout_seconds: 20.0
+  max_retries: 1
+  # Used by the classifier prompt when the user did not select a category.
+  auto_category_label: "auto"
+
+prompts:
+  classify: "prompts/classify_v1.txt"
+  answer: "prompts/answer_v1.txt"
+  answer_zero_shot: "prompts/answer_zero_shot_v1.txt"
+  answer_few_shot: "prompts/answer_few_shot_v1.txt"
+  answer_structured_few_shot: "prompts/answer_structured_few_shot_v1.txt"
+  # Few-shot examples for the classifier in LLM-labeling mode (train split only).
+  classify_few_shot: "prompts/classify_few_shot_v1.txt"
+
+api:
+  host: "127.0.0.1"
+  port: 8000
+
+ui:
+  api_url: "http://127.0.0.1:8000"
+
+chat:
+  max_message_chars: 2000
+  max_history_turns: 6
+
+eval:
+  targets:
+    category_accuracy: 0.80
+    answer_correctness: 0.80
+    ambiguity_handling: 0.80
+    bleu: 30.0
+    user_relevance: 0.70
+    latency_p95_seconds: 10.0
+  human_review_dir: "eval/human_review"
+  answer_review_csv: "eval/human_review/answer_review.csv"
+  ambiguity_cases_path: "eval/ambiguity_cases.jsonl"
+  ambiguity_review_csv: "eval/human_review/ambiguity_review.csv"
+  prompt_compare_val_sample: 100
+  metrics_sample: 100
+  report_md: "eval/report.md"
+  report_json: "eval/report.json"
+  outputs_dir: "eval/outputs"
+  feedback_path: "data/feedback.jsonl"
+  survey_dir: "eval/survey"
+  survey_raters: 10
+  survey_items_per_rater: 15

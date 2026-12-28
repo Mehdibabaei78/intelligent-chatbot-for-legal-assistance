@@ -1,0 +1,48 @@
+item_id,record_id,category,question,system_type,answer,sources
+item-01,isaacus--legalqaeval/microsoft--ms-marco/validation/00000/35954/716410/3,contract,what is an obligation number for a mortgage?,answer,"Direct answer: a corporate assignment of a mortgage occurs when the third party that assumes the obligation for the loan is a corporation. [S1]
+Explanation: The cited passage supports this point [S1].
+Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
+
+This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",S1
+item-02,isaacus--legalqaeval/stanford--squad-v2/validation/00000/3346/5ad15d77645df0001a2d18c3,criminal,When did the Court of Justice deny that the Commission could only propose that there must some criminal sanctions?,answer,"Direct answer: however, in october 2007, the court of justice ruled that the commission could not propose what the criminal sanctions could be, only that there must be some. [S1]
+Explanation: The cited passage supports this point [S1].
+Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
+
+This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",S1
+item-03,isaacus--legalqaeval/google--natural-questions/nq.test/5159/-8747637469328088527,family,who is next in line to inherit the british throne,answer,"Direct answer: she is fourth in line of succession to the british throne, after her paternal grandfather, her father, and her elder brother. [S1]
+Explanation: The cited passage supports this point [S1].
+Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
+
+This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",S1
+item-04,isaacus--legalqaeval/microsoft--ms-marco/validation/00000/21844/990782/5,employment,who is employer under flsa partner,answer,"Direct answer: 205, also known as the california domestic partner rights and responsibilities act of 2003. [S2]
+Explanation: The cited passage supports this point [S2].
+Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
+
+This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",S2
+item-05,isaacus--legalqaeval/microsoft--ms-marco/validation/00000/22109/989252/0,property,definition of house of common?,refuse,"I only answer basic legal questions, such as questions about contracts, criminal law, intellectual property, family law, employment, property, or other legal topics. Your question does not look like a legal question, so I cannot help with it. Please ask a legal question or choose a category.",
+item-06,isaacus--legalqaeval/microsoft--ms-marco/validation/00000/38644/387265/2,other,how useful is bno passport,refuse,"I only answer basic legal questions, such as questions about contracts, criminal law, intellectual property, family law, employment, property, or other legal topics. Your question does not look like a legal question, so I cannot help with it. Please ask a legal question or choose a category.",
+item-07,isaacus--legalqaeval/stanford--squad-v2/validation/00000/3216/5726a3c6f1498d1400e8e5ae,contract,The Social Chapter is a chapter of what treaty?,refuse,"I only answer basic legal questions, such as questions about contracts, criminal law, intellectual property, family law, employment, property, or other legal topics. Your question does not look like a legal question, so I cannot help with it. Please ask a legal question or choose a category.",
+item-08,isaacus--legalqaeval/stanford--squad-v2/validation/00000/6225/5a67dedd8476ee001a58a74e,criminal,Why would course content funding be restricted by the courts?,answer,"Direct answer: non - religious private schools theoretically could qualify for such funding without hassle, preferring the advantages of independent control of their student admissions and course content instead of the public funding they could get with charter status. [S1]
+Explanation: The cited passage supports this point [S1].
+Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
+
+This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",S1
+item-09,isaacus--legalqaeval/microsoft--ms-marco/validation/00000/24878/256392/1,family,how long does it take to finalize a divorce in pa,answer,"Direct answer: how long negative information can be reported. [S4]
+Explanation: The cited passage supports this point [S4].
+Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
+
+This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",S4
+item-10,isaacus--legalqaeval/microsoft--ms-marco/validation/00000/98458/285666/7,employment,how many hours a week for full time benefits,refuse,"I only answer basic legal questions, such as questions about contracts, criminal law, intellectual property, family law, employment, property, or other legal topics. Your question does not look like a legal question, so I cannot help with it. Please ask a legal question or choose a category.",
+item-11,isaacus--legalqaeval/microsoft--ms-marco/validation/00000/41619/533625/6,property,us constitution is a masonic construct,refuse,"I only answer basic legal questions, such as questions about contracts, criminal law, intellectual property, family law, employment, property, or other legal topics. Your question does not look like a legal question, so I cannot help with it. Please ask a legal question or choose a category.",
+item-12,isaacus--legalqaeval/stanford--squad-v2/validation/00000/4920/5a57d668770dc0001aeefde9,other,What is the age of key beds if they are related to a fault and not cut?,refuse,"I only answer basic legal questions, such as questions about contracts, criminal law, intellectual property, family law, employment, property, or other legal topics. Your question does not look like a legal question, so I cannot help with it. Please ask a legal question or choose a category.",
+item-13,isaacus--legalqaeval/stanford--squad-v2/validation/00000/3255/5726a7ecf1498d1400e8e654,contract,In which article does the Treaty of Lisbon prohibit anti-competitive agreements?,answer,"Direct answer: today, the treaty of lisbon prohibits anti - competitive agreements in article 101 ( 1 ), including price fixing. [S1]
+Explanation: The cited passage supports this point [S1].
+Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
+
+This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",S1
+item-14,isaacus--legalqaeval/yang--hotpotqa/hotpot_dev_distractor_v1/2755/5ae0a74e554299603e41842f,criminal,Which case was brought to court first Miller v. California or Gates v. Collier ?,answer,"Direct answer: california "", was a landmark case before the united states supreme court which redefined the constitutional test for determining what constitutes obscene material unprotected by the first amendment. [S1]
+Explanation: it was the first sex discrimination case under title vii to reach the court. [S1]
+Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
+
+This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",S1
+item-15,isaacus--legalqaeval/stanford--squad-v2/validation/00000/1591/571094b7a58dae1900cd6a66,family,What was required of Huguenot children after the Edict was revoked?,refuse,"I only answer basic legal questions, such as questions about contracts, criminal law, intellectual property, family law, employment, property, or other legal topics. Your question does not look like a legal question, so I cannot help with it. Please ask a legal question or choose a category.",

@@ -1,0 +1,148 @@
+{
+  "dataset_id": "isaacus/LegalQAEval",
+  "split_summary": {
+    "totals": {
+      "train": 1928,
+      "val": 241,
+      "test": 241
+    },
+    "by_split_category": {
+      "test": {
+        "contract": 12,
+        "criminal": 25,
+        "employment": 9,
+        "family": 6,
+        "other": 181,
+        "property": 8
+      },
+      "train": {
+        "contract": 100,
+        "criminal": 197,
+        "employment": 73,
+        "family": 46,
+        "other": 1452,
+        "property": 60
+      },
+      "val": {
+        "contract": 12,
+        "criminal": 25,
+        "employment": 9,
+        "family": 6,
+        "other": 181,
+        "property": 8
+      }
+    }
+  },
+  "category": {
+    "auto_label_agreement": {
+      "note": "Agreement with auto (weak keyword) labels. NOT ground truth.",
+      "n": 241,
+      "accuracy": 0.8589211618257261,
+      "macro_f1": 0.6209179350057997
+    },
+    "human_reviewed": {
+      "status": "pending",
+      "n_reviewed": 0,
+      "accuracy": null,
+      "macro_f1": null
+    }
+  },
+  "retrieval": {
+    "n_val_queries": 241,
+    "recall_at_5": 0.6804979253112033,
+    "min_score_threshold": 0.85,
+    "threshold_keeps_share": 0.921161825726141,
+    "best_score_percentiles": {
+      "p10": 0.891,
+      "p50": 0.9919,
+      "p90": 1.0
+    }
+  },
+  "relevance": {
+    "status": "pending",
+    "n_ratings": 0,
+    "share_4_or_5": null,
+    "note": "App ratings from data/feedback.jsonl. Survey results are separate (eval/survey/)."
+  },
+  "answer_metrics": {
+    "n_with_gold": 128,
+    "bleu": 0.5775526070026133,
+    "rouge_l_f1": 0.040474023416332126,
+    "refusal_rate_answerable": 0.59375
+  },
+  "response_types": {
+    "refuse": 149,
+    "answer": 87,
+    "clarify": 5
+  },
+  "latency": {
+    "n": 241,
+    "mean": 0.01178521161978191,
+    "p50": 0.00021979998564347625,
+    "p95": 0.0345140999997966,
+    "max": 0.042669299989938736
+  },
+  "n_answer_review_rows": 100,
+  "llm": "mock",
+  "ambiguity": {
+    "status": "pending_human_review",
+    "n": 60,
+    "by_label": {
+      "ambiguous": {
+        "n": 30,
+        "auto_pass_rate": 0.8333333333333334
+      },
+      "clear": {
+        "n": 30,
+        "auto_pass_rate": 0.8666666666666667
+      }
+    },
+    "auto_pass_rate": 0.85,
+    "human_reviewed": {
+      "n_reviewed": 0,
+      "pass_rate": null
+    }
+  },
+  "prompt_comparison": {
+    "n_val_sample": 100,
+    "llm": "mock",
+    "variants": {
+      "zero_shot": {
+        "prompt_path": "prompts/answer_zero_shot_v1.txt",
+        "bleu": 2.1429495399911036,
+        "rouge_l_f1": 0.06007521414813073,
+        "refusal_rate_answerable": 0.6,
+        "latency_p95_seconds": 0.03561416500888299,
+        "types": {
+          "refuse": 60,
+          "answer": 37,
+          "clarify": 3
+        }
+      },
+      "few_shot": {
+        "prompt_path": "prompts/answer_few_shot_v1.txt",
+        "bleu": 2.1429495399911036,
+        "rouge_l_f1": 0.06007521414813073,
+        "refusal_rate_answerable": 0.6,
+        "latency_p95_seconds": 0.03538614000426605,
+        "types": {
+          "refuse": 60,
+          "answer": 37,
+          "clarify": 3
+        }
+      },
+      "structured_few_shot": {
+        "prompt_path": "prompts/answer_structured_few_shot_v1.txt",
+        "bleu": 2.1429495399911036,
+        "rouge_l_f1": 0.06007521414813073,
+        "refusal_rate_answerable": 0.6,
+        "latency_p95_seconds": 0.034767955006100235,
+        "types": {
+          "refuse": 60,
+          "answer": 37,
+          "clarify": 3
+        }
+      }
+    }
+  }
+}

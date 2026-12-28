@@ -1,0 +1,39 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python / caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Tooling / local metadata
+.idea/
+.vscode/
+
+# Data, models and generated artifacts (rebuilt by the documented commands)
+data/raw/
+data/processed/
+data/feedback.jsonl
+models/
+artifacts/
+eval/outputs/
+eval/survey/responses.csv
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+tmp/
+temp/

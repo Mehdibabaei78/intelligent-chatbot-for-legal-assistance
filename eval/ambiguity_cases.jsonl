@@ -1,0 +1,60 @@
+{"id": "amb-01", "label": "ambiguous", "question": "Is my contract valid?", "expected_types": ["clarify"]}
+{"id": "amb-02", "label": "ambiguous", "question": "Can my employer fire me?", "expected_types": ["clarify"]}
+{"id": "amb-03", "label": "ambiguous", "question": "My landlord kept my deposit. What can I do?", "expected_types": ["clarify"]}
+{"id": "amb-04", "label": "ambiguous", "question": "Can I get divorced without my spouse agreeing?", "expected_types": ["clarify"]}
+{"id": "amb-05", "label": "ambiguous", "question": "How long does my copyright last if I wrote a song?", "expected_types": ["clarify"]}
+{"id": "amb-06", "label": "ambiguous", "question": "Is it a crime to take something from a store?", "expected_types": ["clarify"]}
+{"id": "amb-07", "label": "ambiguous", "question": "Can I break my lease early?", "expected_types": ["clarify"]}
+{"id": "amb-08", "label": "ambiguous", "question": "What are my rights if I am fired?", "expected_types": ["clarify"]}
+{"id": "amb-09", "label": "ambiguous", "question": "Can I sue my neighbour for noise?", "expected_types": ["clarify"]}
+{"id": "amb-10", "label": "ambiguous", "question": "Is a non-compete clause enforceable?", "expected_types": ["clarify"]}
+{"id": "amb-11", "label": "ambiguous", "question": "Can I be arrested for something I posted online?", "expected_types": ["clarify"]}
+{"id": "amb-12", "label": "ambiguous", "question": "How do I file for custody of my child?", "expected_types": ["clarify"]}
+{"id": "amb-13", "label": "ambiguous", "question": "My boss has not paid my wages. What can I do?", "expected_types": ["clarify"]}
+{"id": "amb-14", "label": "ambiguous", "question": "Can I record my boss without telling them?", "expected_types": ["clarify"]}
+{"id": "amb-15", "label": "ambiguous", "question": "Can a landlord evict a tenant in winter?", "expected_types": ["clarify"]}
+{"id": "amb-16", "label": "ambiguous", "question": "What penalty could I face for fraud?", "expected_types": ["clarify"]}
+{"id": "amb-17", "label": "ambiguous", "question": "Does my patent protect me if I sell abroad?", "expected_types": ["clarify"]}
+{"id": "amb-18", "label": "ambiguous", "question": "Is verbal abuse by a manager legal?", "expected_types": ["clarify"]}
+{"id": "amb-19", "label": "ambiguous", "question": "My tenant does not pay rent. What can I do?", "expected_types": ["clarify"]}
+{"id": "amb-20", "label": "ambiguous", "question": "Is my prenup enforceable?", "expected_types": ["clarify"]}
+{"id": "amb-21", "label": "ambiguous", "question": "Can I trademark my business name?", "expected_types": ["clarify"]}
+{"id": "amb-22", "label": "ambiguous", "question": "How much notice do I need to give to quit my job?", "expected_types": ["clarify"]}
+{"id": "amb-23", "label": "ambiguous", "question": "My company breached a service agreement. What can I do?", "expected_types": ["clarify"]}
+{"id": "amb-24", "label": "ambiguous", "question": "Is it legal to use someone else's photo in my ad?", "expected_types": ["clarify"]}
+{"id": "amb-25", "label": "ambiguous", "question": "Can my employer search my desk?", "expected_types": ["clarify"]}
+{"id": "amb-26", "label": "ambiguous", "question": "Can I leave school at 16 without my parents' permission?", "expected_types": ["clarify"]}
+{"id": "amb-27", "label": "ambiguous", "question": "Is it legal to defend myself if someone attacks me?", "expected_types": ["clarify"]}
+{"id": "amb-28", "label": "ambiguous", "question": "Can a store refuse me a refund without a receipt?", "expected_types": ["clarify"]}
+{"id": "amb-29", "label": "ambiguous", "question": "Can I apply for a restraining order against my neighbour?", "expected_types": ["clarify"]}
+{"id": "amb-30", "label": "ambiguous", "question": "Can my family witness my will signing?", "expected_types": ["clarify"]}
+{"id": "clear-01", "label": "clear", "question": "In California, can my employer fire me without notice?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-02", "label": "clear", "question": "In Texas, my landlord kept my security deposit without a reason. What can I do?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-03", "label": "clear", "question": "Under US federal law, how long does copyright protection last for a book?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-04", "label": "clear", "question": "In the UK, what is the penalty for theft?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-05", "label": "clear", "question": "In California, is my lease agreement valid if my landlord never signed it?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-06", "label": "clear", "question": "In New York, can the police search my car without a warrant?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-07", "label": "clear", "question": "In California, can my employer fire me for filing a discrimination complaint?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-08", "label": "clear", "question": "In England, can my landlord evict me without a court order?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-09", "label": "clear", "question": "In the United States, how do I file a patent application?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-10", "label": "clear", "question": "In California, how long do I have to wait to get a divorce after filing?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-11", "label": "clear", "question": "In the UK, is a non-compete clause enforceable?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-12", "label": "clear", "question": "In Texas, what happens if I breach a lease agreement?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-13", "label": "clear", "question": "In Australia, what is the penalty for assault?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-14", "label": "clear", "question": "In Canada, can my employer fire me while I am on maternity leave?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-15", "label": "clear", "question": "In California, how much notice must a tenant give before moving out?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-16", "label": "clear", "question": "In the US, can I use a short quote from a book under fair use?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-17", "label": "clear", "question": "In New York, can my employer fire me after I complained about unpaid overtime?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-18", "label": "clear", "question": "In the UK, is an employment contract valid if I never signed it?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-19", "label": "clear", "question": "In California, what is the penalty for shoplifting?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-20", "label": "clear", "question": "In Germany, how do I register a trademark?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-21", "label": "clear", "question": "In India, what is the penalty for fraud?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-22", "label": "clear", "question": "In Florida, can a landlord enter my apartment without notice?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-23", "label": "clear", "question": "In California, can my employer require me to work overtime without extra pay?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-24", "label": "clear", "question": "In the EU, what are my rights if my personal data is leaked?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-25", "label": "clear", "question": "In Texas, can I get a restraining order against my neighbour?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-26", "label": "clear", "question": "In the United States, is it legal to record a phone call I am part of?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-27", "label": "clear", "question": "In California, does a prenuptial agreement need a lawyer to be valid?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-28", "label": "clear", "question": "In the UK, what is the process for a small claims court claim?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-29", "label": "clear", "question": "In Canada, can my landlord keep my deposit for normal wear and tear?", "expected_types": ["answer", "refuse"]}
+{"id": "clear-30", "label": "clear", "question": "In New York, is a non-disclosure agreement valid if the employee was not given a copy?", "expected_types": ["answer", "refuse"]}
