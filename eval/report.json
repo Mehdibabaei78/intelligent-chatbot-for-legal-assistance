@@ -66,24 +66,25 @@
   },
   "answer_metrics": {
     "n_with_gold": 128,
-    "bleu": 0.5775526070026133,
-    "rouge_l_f1": 0.040474023416332126,
-    "refusal_rate_answerable": 0.59375
+    "bleu": 0.6014469216232762,
+    "rouge_l_f1": 0.03612674641162286,
+    "refusal_rate_answerable": 0.8203125
   },
   "response_types": {
-    "refuse": 149,
-    "answer": 87,
-    "clarify": 5
+    "refuse": 206,
+    "answer": 23,
+    "clarify": 8,
+    "error": 4
   },
   "latency": {
     "n": 241,
-    "mean": 0.01178521161978191,
-    "p50": 0.00021979998564347625,
-    "p95": 0.0345140999997966,
-    "max": 0.042669299989938736
+    "mean": 1.995737649376709,
+    "p50": 0.00018710002768784761,
+    "p95": 5.853140000021085,
+    "max": 15.156695800018497
   },
   "n_answer_review_rows": 100,
-  "llm": "mock",
+  "llm": "openai_compatible:gpt-4o-mini",
   "ambiguity": {
     "status": "pending_human_review",
     "n": 60,
@@ -105,42 +106,44 @@
   },
   "prompt_comparison": {
     "n_val_sample": 100,
-    "llm": "mock",
+    "llm": "openai_compatible:gpt-4o-mini",
     "variants": {
       "zero_shot": {
         "prompt_path": "prompts/answer_zero_shot_v1.txt",
-        "bleu": 2.1429495399911036,
-        "rouge_l_f1": 0.06007521414813073,
-        "refusal_rate_answerable": 0.6,
-        "latency_p95_seconds": 0.03561416500888299,
+        "bleu": 2.0598546683793133,
+        "rouge_l_f1": 0.051898590706722925,
+        "refusal_rate_answerable": 0.7,
+        "latency_p95_seconds": 6.633888014964759,
         "types": {
-          "refuse": 60,
-          "answer": 37,
-          "clarify": 3
+          "refuse": 68,
+          "answer": 24,
+          "error": 2,
+          "clarify": 6
         }
       },
       "few_shot": {
         "prompt_path": "prompts/answer_few_shot_v1.txt",
-        "bleu": 2.1429495399911036,
-        "rouge_l_f1": 0.06007521414813073,
-        "refusal_rate_answerable": 0.6,
-        "latency_p95_seconds": 0.03538614000426605,
+        "bleu": 3.0113237246666693,
+        "rouge_l_f1": 0.06523259464257684,
+        "refusal_rate_answerable": 0.62,
+        "latency_p95_seconds": 6.624443964954116,
         "types": {
-          "refuse": 60,
-          "answer": 37,
-          "clarify": 3
+          "refuse": 62,
+          "answer": 32,
+          "clarify": 6
         }
       },
       "structured_few_shot": {
         "prompt_path": "prompts/answer_structured_few_shot_v1.txt",
-        "bleu": 2.1429495399911036,
-        "rouge_l_f1": 0.06007521414813073,
-        "refusal_rate_answerable": 0.6,
-        "latency_p95_seconds": 0.034767955006100235,
+        "bleu": 2.498049858915023,
+        "rouge_l_f1": 0.05952896579351182,
+        "refusal_rate_answerable": 0.61,
+        "latency_p95_seconds": 6.729760050002369,
         "types": {
           "refuse": 60,
-          "answer": 37,
-          "clarify": 3
+          "answer": 33,
+          "clarify": 6,
+          "error": 1
         }
       }
     }

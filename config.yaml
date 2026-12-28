@@ -1,4 +1,4 @@
-# Central configuration. All thresholds live here and are tuned on validation data only.
+﻿# Central configuration. All thresholds live here and are tuned on validation data only.
 project:
   name: "Legal Assistance Chatbot"
   disclaimer: "This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer."
@@ -98,7 +98,7 @@ llm:
   provider: "mock"
   model: "gpt-4o-mini"
   base_url: "https://api.openai.com/v1"
-  api_key_env: "OPENAI_API_KEY"
+  api_key_env: "LLM_API_KEY"
   temperature: 0.0
   max_tokens: 700
   timeout_seconds: 20.0
@@ -147,3 +147,4 @@ eval:
   survey_dir: "eval/survey"
   survey_raters: 10
   survey_items_per_rater: 15
+

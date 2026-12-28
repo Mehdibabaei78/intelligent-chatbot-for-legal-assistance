@@ -1,7 +1,7 @@
 # Evaluation Report
 
 - Dataset: `isaacus/LegalQAEval`
-- LLM provider: `mock`
+- LLM provider: `openai_compatible:gpt-4o-mini`
 - Split sizes: {"train": 1928, "val": 241, "test": 241}
 - Retrieval index splits (test never indexed): ['train', 'val']
 - Retrieval threshold: 0.85
@@ -13,10 +13,10 @@
 | Category accuracy (human-reviewed test labels) | pending (auto-label agreement: 85.9%, n=241; NOT ground truth) | ≥ 80% | pending |
 | Answer correctness (human, 100 test cases) | pending (review CSV: eval/human_review/answer_review.csv) | ≥ 80% | pending |
 | Ambiguity handling (human, 30+30 cases) | pending (auto expected-behavior pass: 85.0%, n=60) | ≥ 80% | pending |
-| BLEU (corpus, 0-100, refusals scored) | 0.58 | > 30 | missed |
-| ROUGE-L (F1) | 0.0405 | report | reported |
+| BLEU (corpus, 0-100, refusals scored) | 0.60 | > 30 | missed |
+| ROUGE-L (F1) | 0.0361 | report | reported |
 | User relevance (share of ratings 4-5) | pending (no ratings yet; survey pack in eval/survey/) | > 70% | pending |
-| Latency p95 | 0.03 s (mock, n=241) | < 10 s | met |
+| Latency p95 | 5.85 s (openai_compatible:gpt-4o-mini, n=241) | < 10 s | met |
 
 Notes:
 - Human results are **pending** until reviewers fill the CSVs in `eval/human_review/`.
@@ -27,9 +27,9 @@ Notes:
 
 - Recall@5 (validation, 241 queries): **0.680**
 - Share of validation queries above retrieval threshold: **92.1%**
-- Refusal rate on answerable test items (refusals scored in BLEU/ROUGE): **59.4%**
-- Response type counts (test): {"refuse": 149, "answer": 87, "clarify": 5}
-- Latency: p50 0.000 s, p95 0.035 s, mean 0.012 s
+- Refusal rate on answerable test items (refusals scored in BLEU/ROUGE): **82.0%**
+- Response type counts (test): {"refuse": 206, "answer": 23, "clarify": 8, "error": 4}
+- Latency: p50 0.000 s, p95 5.853 s, mean 1.996 s
 
 ## Prompt engineering
 
@@ -37,11 +37,11 @@ Three versioned answer prompts were compared on validation data (same classifier
 
 | Variant | File | BLEU | ROUGE-L F1 | Refusal rate (answerable) | Latency p95 (s) |
 | --- | --- | --- | --- | --- | --- |
-| zero_shot | `prompts/answer_zero_shot_v1.txt` | 2.14 | 0.0601 | 60.0% | 0.036 |
-| few_shot | `prompts/answer_few_shot_v1.txt` | 2.14 | 0.0601 | 60.0% | 0.035 |
-| structured_few_shot | `prompts/answer_structured_few_shot_v1.txt` | 2.14 | 0.0601 | 60.0% | 0.035 |
+| zero_shot | `prompts/answer_zero_shot_v1.txt` | 2.06 | 0.0519 | 70.0% | 6.634 |
+| few_shot | `prompts/answer_few_shot_v1.txt` | 3.01 | 0.0652 | 62.0% | 6.624 |
+| structured_few_shot | `prompts/answer_structured_few_shot_v1.txt` | 2.50 | 0.0595 | 61.0% | 6.730 |
 
-- Validation sample size: 100 answerable questions. LLM: `mock`.
+- Validation sample size: 100 answerable questions. LLM: `openai_compatible:gpt-4o-mini`.
 - Few-shot examples come from the train split only. Test data is never used for examples, indexing or threshold tuning.
 - The classifier sets the category. The classify prompt only supplies intent and ambiguity. JSON output is validated against a strict schema; failures trigger one retry, then an `error` response.
 

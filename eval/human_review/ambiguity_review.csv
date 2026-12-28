@@ -13,11 +13,7 @@ amb-11,ambiguous,Can I be arrested for something I posted online?,,clarify,clari
 amb-12,ambiguous,How do I file for custody of my child?,,clarify,clarify,Which country or state does this apply to?,True,,,
 amb-13,ambiguous,My boss has not paid my wages. What can I do?,,clarify,clarify,Which country or state does this apply to?,True,,,
 amb-14,ambiguous,Can I record my boss without telling them?,,clarify,clarify,Which country or state does this apply to?,True,,,
-amb-15,ambiguous,Can a landlord evict a tenant in winter?,,clarify,answer,"Direct answer: read on to learn tenant rights when it comes to landlord access to your rental unit in arizona. [S3]
-Explanation: The cited passage supports this point [S3].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",False,,,
+amb-15,ambiguous,Can a landlord evict a tenant in winter?,,clarify,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",False,,,
 amb-16,ambiguous,What penalty could I face for fraud?,,clarify,clarify,Which country or state does this apply to?,True,,,
 amb-17,ambiguous,Does my patent protect me if I sell abroad?,,clarify,clarify,Which country or state does this apply to?,True,,,
 amb-18,ambiguous,Is verbal abuse by a manager legal?,,clarify,refuse,"I could not find enough reliable information in my legal sources to answer this. Try rephrasing your question or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",False,,,
@@ -33,129 +29,39 @@ amb-27,ambiguous,Is it legal to defend myself if someone attacks me?,,clarify,cl
 amb-28,ambiguous,Can a store refuse me a refund without a receipt?,,clarify,clarify,Which country or state does this apply to?,True,,,
 amb-29,ambiguous,Can I apply for a restraining order against my neighbour?,,clarify,clarify,Which country or state does this apply to?,True,,,
 amb-30,ambiguous,Can my family witness my will signing?,,clarify,clarify,Your question could be about criminal or family. Which one should I use?,True,,,
-clear-01,clear,"In California, can my employer fire me without notice?",,answer|refuse,answer,"Direct answer: ) back to top of page why did i receive the notice of hearing? [S1]
-Explanation: The cited passage supports this point [S1].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-02,clear,"In Texas, my landlord kept my security deposit without a reason. What can I do?",,answer|refuse,answer,"Direct answer: california law therefore specifies procedures that the landlord must follow for refunding, using, and accounting for tenants'security deposits. [S1]
-Explanation: the most common disagreement between landlords and tenants is over the refund of the tenant's security deposit after the tenant has moved out of the rental unit. [S1]
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-03,clear,"Under US federal law, how long does copyright protection last for a book?",,answer|refuse,answer,"Direct answer: no lines are drawn by the law between what is creative enough to be protected by copyright and what is not creative enough. [S1]
-Explanation: The cited passage supports this point [S1].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
+clear-01,clear,"In California, can my employer fire me without notice?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-02,clear,"In Texas, my landlord kept my security deposit without a reason. What can I do?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-03,clear,"Under US federal law, how long does copyright protection last for a book?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
 clear-04,clear,"In the UK, what is the penalty for theft?",,answer|refuse,clarify,Your question could be about criminal or other. Which one should I use?,False,,,
-clear-05,clear,"In California, is my lease agreement valid if my landlord never signed it?",,answer|refuse,answer,"Direct answer: if you have a month - to - month lease, neither you nor your landlord is obligated to keep your agreement for more than one month at a time. [S1]
-Explanation: The cited passage supports this point [S1].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-06,clear,"In New York, can the police search my car without a warrant?",,answer|refuse,answer,"Direct answer: generally speaking, police officers do not need a special "" no - knock "" warrant before making a no - knock search. [S1]
-Explanation: The cited passage supports this point [S1].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-07,clear,"In California, can my employer fire me for filing a discrimination complaint?",,answer|refuse,answer,"Direct answer: for age discrimination, the filing deadline is only extended to 300 days if there is a state law prohibiting age discrimination in employment and a state agency or authority enforcing that law. [S2]
-Explanation: The cited passage supports this point [S2].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-08,clear,"In England, can my landlord evict me without a court order?",,answer|refuse,answer,"Direct answer: to vacate a court order or judgment means to cancel it or render it null and void. [S5]
-Explanation: a person may vacate property voluntarily or involuntarily through the issuance of an eviction order by a court. [S5]
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-09,clear,"In the United States, how do I file a patent application?",,answer|refuse,answer,"Direct answer: edison executed a patent application for his electric vote recorder, for which he later is issued his first patent. [S2]
-Explanation: The cited passage supports this point [S2].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-10,clear,"In California, how long do I have to wait to get a divorce after filing?",,answer|refuse,answer,"Direct answer: trustee in california within the six month period prior to filing. [S1]
-Explanation: The cited passage supports this point [S1].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
+clear-05,clear,"In California, is my lease agreement valid if my landlord never signed it?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-06,clear,"In New York, can the police search my car without a warrant?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-07,clear,"In California, can my employer fire me for filing a discrimination complaint?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-08,clear,"In England, can my landlord evict me without a court order?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-09,clear,"In the United States, how do I file a patent application?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-10,clear,"In California, how long do I have to wait to get a divorce after filing?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
 clear-11,clear,"In the UK, is a non-compete clause enforceable?",,answer|refuse,refuse,"I could not find enough reliable information in my legal sources to answer this. Try rephrasing your question or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
-clear-12,clear,"In Texas, what happens if I breach a lease agreement?",,answer|refuse,answer,"Direct answer: broadly put, a lease agreement is a contract between two parties, the lessor and the lessee. [S2]
-Explanation: The cited passage supports this point [S2].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
+clear-12,clear,"In Texas, what happens if I breach a lease agreement?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-13,clear,"In Australia, what is the penalty for assault?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-14,clear,"In Canada, can my employer fire me while I am on maternity leave?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-15,clear,"In California, how much notice must a tenant give before moving out?",,answer|refuse,answer,"A tenant in California with a month-to-month lease must give 30 days' notice before moving out [S3]. 
 
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-13,clear,"In Australia, what is the penalty for assault?",,answer|refuse,answer,"Direct answer: queensland abolished the death penalty in 1922. [S1]
-Explanation: The cited passage supports this point [S1].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
+This means that if a tenant decides to leave, they need to inform the landlord at least 30 days in advance. 
 
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-14,clear,"In Canada, can my employer fire me while I am on maternity leave?",,answer|refuse,answer,"Direct answer: this means that an employee cannot sue their employer for damages following an accident. [S2]
-Explanation: in michigan, you must inform your employer of the accident which caused your injury within 90 days. [S2]
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-15,clear,"In California, how much notice must a tenant give before moving out?",,answer|refuse,answer,"Direct answer: you must wait until the following day to present the notice to your tenant. [S2]
-Explanation: The cited passage supports this point [S2].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
+Limits: This information applies specifically to month-to-month leases; different rules may apply for fixed-term leases or other situations.
 
 This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
 clear-16,clear,"In the US, can I use a short quote from a book under fair use?",,answer|refuse,refuse,"I only answer basic legal questions, such as questions about contracts, criminal law, intellectual property, family law, employment, property, or other legal topics. Your question does not look like a legal question, so I cannot help with it. Please ask a legal question or choose a category.",True,,,
-clear-17,clear,"In New York, can my employer fire me after I complained about unpaid overtime?",,answer|refuse,answer,"Direct answer: he attended the public schools of new york city and engaged in the cigar manufacturing business. [S4]
-Explanation: The cited passage supports this point [S4].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-18,clear,"In the UK, is an employment contract valid if I never signed it?",,answer|refuse,answer,"Direct answer: this contract of sale is not valid since there is no consideration. [S1]
-Explanation: if, the essential elements are missing, then the contract of sale will not be valid. [S1]
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-19,clear,"In California, what is the penalty for shoplifting?",,answer|refuse,answer,"Direct answer: california dui school & court - required alcohol programs. [S1]
-Explanation: courts take the california dui school requirement very seriously. [S1]
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-20,clear,"In Germany, how do I register a trademark?",,answer|refuse,answer,"Direct answer: patent and trademark office. [S2]
-Explanation: The cited passage supports this point [S2].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-21,clear,"In India, what is the penalty for fraud?",,answer|refuse,answer,"Direct answer: definition of fraud for students. [S2]
-Explanation: 1 1 : trickery, deceit they got the money by fraud. [S2]
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-22,clear,"In Florida, can a landlord enter my apartment without notice?",,answer|refuse,answer,"Direct answer: what are your rights when it comes to your landlord showing your apartment to prospective tenants when you're moving out? [S1]
-Explanation: The cited passage supports this point [S1].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
+clear-17,clear,"In New York, can my employer fire me after I complained about unpaid overtime?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-18,clear,"In the UK, is an employment contract valid if I never signed it?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-19,clear,"In California, what is the penalty for shoplifting?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-20,clear,"In Germany, how do I register a trademark?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-21,clear,"In India, what is the penalty for fraud?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-22,clear,"In Florida, can a landlord enter my apartment without notice?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
 clear-23,clear,"In California, can my employer require me to work overtime without extra pay?",,answer|refuse,clarify,Your question could be about employment or other. Which one should I use?,False,,,
-clear-24,clear,"In the EU, what are my rights if my personal data is leaked?",,answer|refuse,answer,"Direct answer: the us privacy act has never offered data protection rights to europeans. [S3]
-Explanation: The cited passage supports this point [S3].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
+clear-24,clear,"In the EU, what are my rights if my personal data is leaked?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
 clear-25,clear,"In Texas, can I get a restraining order against my neighbour?",,answer|refuse,clarify,Your question could be about property or other. Which one should I use?,False,,,
-clear-26,clear,"In the United States, is it legal to record a phone call I am part of?",,answer|refuse,answer,"Direct answer: if you need a court admissible ( legal ) dna paternity test, and are not a new york resident, call ddc at 1 - 800 - 329 - 7519. [S4]
-Explanation: ddc's home dna paternity test is not intended for legal purposes. [S4]
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
+clear-26,clear,"In the United States, is it legal to record a phone call I am part of?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
 clear-27,clear,"In California, does a prenuptial agreement need a lawyer to be valid?",,answer|refuse,clarify,Your question could be about contract or family. Which one should I use?,False,,,
-clear-28,clear,"In the UK, what is the process for a small claims court claim?",,answer|refuse,answer,"Direct answer: an appeal of a small claims judgment is a request to reverse the decision by having the case heard again in the civil division of the superior court. [S1]
-Explanation: a plaintiff does not have the right to appeal a small claims judgment except in certain circumstances which will be explained further on. [S1]
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-29,clear,"In Canada, can my landlord keep my deposit for normal wear and tear?",,answer|refuse,answer,"Direct answer: if you have a month - to - month lease, neither you nor your landlord is obligated to keep your agreement for more than one month at a time. [S1]
-Explanation: The cited passage supports this point [S1].
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
-clear-30,clear,"In New York, is a non-disclosure agreement valid if the employee was not given a copy?",,answer|refuse,answer,"Direct answer: a new york class c felony can result in high fines and incarceration up to ten years. [S5]
-Explanation: a c felony in new york is a lesser felony charge that can indicate types of assault, fraud, types of theft, robbery, larceny — even drug distribution would fall into this category. [S5]
-Limits: This is general legal information based on the cited source, not legal advice. Rules vary by jurisdiction and the facts of your case.
-
-This chatbot gives general legal information, not legal advice. For advice about your situation, talk to a licensed lawyer.",True,,,
+clear-28,clear,"In the UK, what is the process for a small claims court claim?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-29,clear,"In Canada, can my landlord keep my deposit for normal wear and tear?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
+clear-30,clear,"In New York, is a non-disclosure agreement valid if the employee was not given a copy?",,answer|refuse,refuse,"The sources I found are not enough to answer this question reliably. Try adding details or choose a category: contract, criminal, intellectual_property, family, employment, property, other.",True,,,
